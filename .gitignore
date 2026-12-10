@@ -6,9 +6,10 @@ app/dist/
 app/dist-installer/
 app/build-resources/dist/
 
-# Build artifacts
+# Build artifacts (except the final installer for release)
 *.exe
 *.msi
+!Publicacion/PDFtoEXCEL Setup *.exe
 
 # Archivos temporales
 *.log
