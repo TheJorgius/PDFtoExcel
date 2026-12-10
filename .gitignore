@@ -1,0 +1,35 @@
+# Dependencias
+node_modules/
+
+# Distribuciones compiladas
+app/dist/
+app/dist-installer/
+app/build-resources/dist/
+
+# Build artifacts
+*.exe
+*.msi
+
+# Archivos temporales
+*.log
+*.tmp
+*.cache
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Entorno
+.env
+.env.local
+
+# OS
+Desktop.ini
+
+# Datos privados / ejemplos (no subir al repo)
+ejemplo/
+tus extracciones/

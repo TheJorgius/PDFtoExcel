@@ -1,0 +1,45 @@
+PDFtoEXCEL - Convertidor de PDF a Excel
+Copyright (c) 2026 Jorge Lucena Sanz. Todos los derechos reservados.
+Software solicitado por Uncrewed Aerosystems Ibérica, S.L.
+
+LICENCIA PRIVADA / PROPIETARIA
+
+Este software es propiedad exclusiva de Jorge Lucena Sanz ("el Titular"),
+solicitado por Uncrewed Aerosystems Ibérica, S.L.
+Todos los derechos de propiedad intelectual e industrial sobre el Software
+quedan reservados al Titular.
+
+USO PERSONAL GRATUITO:
+El uso personal y gratuito del Software está permitido de forma libre
+para cualquier usuario final.
+
+QUEDA EXPRESAMENTE PROHIBIDO SIN AUTORIZACIÓN PREVIA Y POR ESCRITO DEL TITULAR:
+
+- La reproducción total o parcial del Software con fines de distribución
+- La distribución, comunicación pública o puesta a disposición del Software
+- La modificación, adaptación, traducción o creación de obras derivadas
+- La descompilación, ingeniería inversa o desensamblaje del Software
+- El alquiler, arrendamiento, préstamo, sublicencia o cesión del Software
+- La eliminación o alteración de avisos de copyright, marcas o identificadores
+- El uso comercial o empresarial sin licencia comercial correspondiente
+
+USO PERMITIDO:
+El usuario final puede utilizar el Software gratuitamente para fines
+personales. Cualquier otro uso, incluido el comercial o empresarial,
+requiere la licencia correspondiente otorgada por el Titular.
+
+GARANTÍAS Y RESPONSABILIDAD:
+EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO,
+EXPRESA O IMPLÍCITA, INCLUYENDO PERO NO LIMITADO A LAS GARANTÍAS DE
+COMERCIABILIDAD, IDONEIDAD PARA UN PROPÓSITO PARTICULAR Y NO INFRACCIÓN.
+EN NINGÚN CASO EL TITULAR SERÁ RESPONSABLE DE NINGÚN DAÑO DIRECTO,
+INDIRECTO, INCIDENTAL, ESPECIAL, EJEMPLAR O CONSECUENTE (INCLUYENDO PERO
+NO LIMITADO A LA ADQUISICIÓN DE BIENES O SERVICIOS SUSTITUTOS, PÉRDIDA DE
+USO, DATOS O BENEFICIOS, O INTERRUPCIÓN DE NEGOCIO) DERIVADO DE O EN
+CONEXIÓN CON EL USO O IMPOSIBILIDAD DE USO DEL SOFTWARE.
+
+Para consultas sobre licencias comerciales, contactar a:
+Jorge Lucena Sanz
+
+El programa completo actual se encuentra hospedado en:
+https://github.com/TheJorgius/PDFtoExcel

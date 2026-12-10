@@ -1,0 +1,97 @@
+{
+  "name": "pdftoexcel",
+  "version": "1.0.0",
+  "description": "Convierte extractos PDF (Wise y PDFs genéricos) a libros de Excel.",
+  "main": "main.js",
+  "author": "Jorge Lucena Sanz",
+  "license": "Proprietary",
+  "scripts": {
+    "start": "electron .",
+    "convert": "node tools/convert-cli.js",
+    "smoke": "electron tools/smoke.js",
+    "verify": "node tools/verify-packaged.js",
+    "dist": "node tools/package-app.mjs",
+    "build:installer": "node tools/build-installer.js",
+    "build:portable": "electron-builder --win portable",
+    "build:msi": "electron-builder --win msi",
+    "build:all": "node tools/build-installer.js",
+    "build:distributable": "node tools/build-distributable.js"
+  },
+  "build": {
+    "appId": "com.jorge.pdftoexcel",
+    "productName": "PDFtoEXCEL",
+    "copyright": "Copyright © 2026 Jorge Lucena Sanz",
+    "directories": {
+      "output": "dist-installer",
+      "buildResources": "build-resources"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*",
+      "ui/**/*",
+      "node_modules/**/*",
+      "package.json"
+    ],
+    "extraResources": [],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "msi",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build-resources/icon.ico",
+      "certificateFile": "",
+      "certificatePassword": "",
+      "signAndEditExecutable": false,
+      "sign": null
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "PDFtoEXCEL",
+      "uninstallDisplayName": "PDFtoEXCEL",
+      "license": "build-resources/LICENSE.txt",
+      "installerIcon": "build-resources/icon.ico",
+      "uninstallerIcon": "build-resources/icon.ico",
+      "installerHeaderIcon": "build-resources/icon.ico",
+      "deleteAppDataOnUninstall": false
+    },
+    "portable": {
+      "artifactName": "PDFtoEXCEL-${version}-portable.exe"
+    },
+    "msi": {
+      "artifactName": "PDFtoEXCEL-${version}-setup.msi",
+      "oneClick": false,
+      "perMachine": true
+    }
+  },
+  "dependencies": {
+    "canvas": "^3.2.3",
+    "exceljs": "^4.4.0",
+    "pdfjs-dist": "^4.10.38"
+  },
+  "devDependencies": {
+    "@electron/packager": "^18.3.6",
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8",
+    "rcedit": "^5.0.2"
+  }
+}
